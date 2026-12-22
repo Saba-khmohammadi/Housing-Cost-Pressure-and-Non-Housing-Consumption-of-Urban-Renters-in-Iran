@@ -1,0 +1,151 @@
+,0
+Head_Self_Employed_Days_per_Week,0.7487494803470611
+Head_Self_Employed_Hours_per_Day,0.7487159543510038
+Head_Self_Employed_Industry_Code,0.7441899448832625
+Head_Self_Employed_Occupation_Code,0.744183239684051
+Head_Self_Employed_Income,0.7441765344848396
+Head_Self_Employed_Employment_Status,0.7441765344848396
+Head_Employment_Hours_per_Day,0.6341576258230632
+Head_Employment_Days_per_Week,0.6341442154246403
+Head_Employment_Occupation_Code,0.614994166476686
+Head_Employment_Industry_Code,0.6149874612774745
+Head_Employment_Employment_Status,0.6149874612774745
+Head_Employment_Sector,0.6149874612774745
+Head_Employment_Income,0.6149874612774745
+Spouse_Years_of_Schooling,0.33878019015944966
+Spouse_Education_Level,0.3172833214874814
+Head_Years_of_Schooling,0.23140312998699192
+Head_Education_Level,0.17810350145502823
+Spouse_Age,0.16982258042886453
+Spouse_Activity_Status,0.16982258042886453
+Spouse_Sex,0.16982258042886453
+Spouse_Marital_Status,0.16982258042886453
+Spouse_Is_Literate,0.16982258042886453
+Spouse_Is_Student,0.16982258042886453
+Heating_Fuel,0.017399991953760945
+Hotwater_Fuel,0.0032520216175622577
+Meat,0.0026954900830103664
+Fruits and Nuts,0.0026954900830103664
+"Milk, Other Dairy Product Excluding Butter, and Eggs",0.0026954900830103664
+"Oils, Fats and Butter",0.0026954900830103664
+"Tea, Coffee and Cocoa Drinks",0.0026954900830103664
+"Sugar, Confectionery and Desserts",0.0026954900830103664
+Cereals and Cereal Products,0.0026954900830103664
+Soft Drinks,0.0026954900830103664
+Vegetables and Pulses,0.0026954900830103664
+"Spices, Condiments and Other Food Products",0.0026954900830103664
+Cooking_Fuel,2.6820796845874292e-05
+Cash_Transfer,1.3410398422937146e-05
+Cash_Public,1.3410398422937146e-05
+Cash_Retirement,1.3410398422937146e-05
+Cash_NonAgricultural,1.3410398422937146e-05
+Cash_Private,1.3410398422937146e-05
+Cash_Interest,1.3410398422937146e-05
+Cash_Home_Production,1.3410398422937146e-05
+Cash_Cooperative,1.3410398422937146e-05
+Cash_Aid,1.3410398422937146e-05
+Cash_Agricultural,1.3410398422937146e-05
+Cash_Subsidy,1.3410398422937146e-05
+NonCash_HomeProduction,1.3410398422937146e-05
+NonCash_Agricultural,1.3410398422937146e-05
+NonCash_Cooperative,1.3410398422937146e-05
+Income_Decile_OECD_Modified,1.3410398422937146e-05
+Income_Decile_OECD,1.3410398422937146e-05
+Income,1.3410398422937146e-05
+Passive_Income,1.3410398422937146e-05
+Active_Income,1.3410398422937146e-05
+Other_Passive_Income,1.3410398422937146e-05
+Aid_and_Transfer,1.3410398422937146e-05
+Rent,1.3410398422937146e-05
+Self-Employed_Income,1.3410398422937146e-05
+Employment_Income,1.3410398422937146e-05
+Cash_Other_Passive_Income,1.3410398422937146e-05
+NonCash_Aid_and_Transfer,1.3410398422937146e-05
+Cash_Aid_and_Transfer,1.3410398422937146e-05
+NonCash_ImputedRent,1.3410398422937146e-05
+Cash_Rent,1.3410398422937146e-05
+NonCash_Self-Employed_Income,1.3410398422937146e-05
+Cash_Self-Employed_Income,1.3410398422937146e-05
+NonCash_Employment_Income,1.3410398422937146e-05
+Cash_Employment_Income,1.3410398422937146e-05
+NonCash_Public,1.3410398422937146e-05
+NonCash_Private,1.3410398422937146e-05
+NonCash_ImputedRent_Ownership,1.3410398422937146e-05
+NonCash_ImputedRent_Mortgage,1.3410398422937146e-05
+NonCash_Donation,1.3410398422937146e-05
+NonCash_NonAgricultural,1.3410398422937146e-05
+Head_Sex,6.705199211468573e-06
+Transport,0.0
+Year,0.0
+Restaurants and Accommodation Services,0.0
+Gross_Expenditure_Decile_OECD,0.0
+Gross_Expenditure_Decile_OECD_Modified,0.0
+Transfer Payments,0.0
+Food and Non-Alcoholic Beverages,0.0
+Recreation and Culture,0.0
+Has_Car,0.0
+Has_Dishwasher,0.0
+Has_Sewing_Machine,0.0
+Has_Washing_Machine,0.0
+Has_Vacuum_Cleaner,0.0
+Has_Oven,0.0
+Has_Freezer_Refrigerator,0.0
+Has_Freezer,0.0
+Has_Refrigerator,0.0
+Has_Cellphone,0.0
+Has_Phone,0.0
+Has_Internet,0.0
+Has_PC,0.0
+Has_TV,0.0
+Has_Motorcycle,0.0
+Has_Kitchen,0.0
+Has_Pipe_Water,0.0
+Has_Bathroom,0.0
+Number_of_Rooms,0.0
+House_Area,0.0
+Structure_Type,0.0
+Tenure,0.0
+Weight,0.0
+County,0.0
+County_Code,0.0
+Province,0.0
+Province_Code,0.0
+Urban_Rural,0.0
+Urban_Rural_Code,0.0
+Season,0.0
+Season_Number,0.0
+Has_Microwave_Oven,0.0
+Has_Electricity,0.0
+Other Commodities,0.0
+Head_Age,0.0
+Information and Communication,0.0
+"Housing, Water, Electricity, Gas and Other Fuels",0.0
+Health,0.0
+Furnishings Household Equipment and Routine Household Maintenance,0.0
+ID,0.0
+Education Services,0.0
+Clothing and Footwear,0.0
+Alcoholic Beverages Tobacco and Norcotics,0.0
+Gross_Expenditure,0.0
+Net_Expenditure,0.0
+Head_Activity_Status,0.0
+Head_Marital_Status,0.0
+Head_Is_Student,0.0
+Head_Is_Literate,0.0
+Square_Root_Equivalence_Scale,0.0
+Has_Natural_Gas,0.0
+OECD_Modified_Equivalence_Scale,0.0
+OECD_Equivalence_Scale,0.0
+Number_of_Students,0.0
+Number_of_Literate_Members,0.0
+Number_of_Active_Members,0.0
+Number_of_Childs,0.0
+Number_of_Spouses,0.0
+Family_Size,0.0
+Has_Split_AC,0.0
+Has_Central_Heating,0.0
+Has_Water_Heater,0.0
+Has_Central_AC,0.0
+Has_Evaporative_AC,0.0
+Has_Sewerage,0.0
+renter,0.0

@@ -1,0 +1,13 @@
+{
+  "head_sex_labels": [
+    "Female",
+    "Male"
+  ],
+  "unexpected_head_sex_labels": [],
+  "head_sex_mapping_expected_labels": true,
+  "design_columns": 325,
+  "design_rank": 325,
+  "redundant_columns": 0,
+  "full_column_rank": true,
+  "fe_encoding": "province-year reference dummies + renter×province reference dummies + renter×year reference dummies"
+}

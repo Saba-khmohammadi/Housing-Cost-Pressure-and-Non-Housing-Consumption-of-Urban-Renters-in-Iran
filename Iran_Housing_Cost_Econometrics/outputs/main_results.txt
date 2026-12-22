@@ -1,0 +1,27 @@
+
+===================================================
+                        Preferred weighted FE model
+---------------------------------------------------
+const                   18.477***                  
+                        (0.060)                    
+renter                  0.056**                    
+                        (0.025)                    
+interaction             -0.052                     
+                        (0.051)                    
+Family_Size             0.013                      
+                        (0.010)                    
+Head_Age                -0.006***                  
+                        (0.000)                    
+Number_of_Childs        -0.001                     
+                        (0.009)                    
+income_decile           0.166***                   
+                        (0.006)                    
+Head_Years_of_Schooling 0.010***                   
+                        (0.001)                    
+head_female             -0.120***                  
+                        (0.014)                    
+R-squared               0.433                      
+R-squared Adj.          0.431                      
+===================================================
+Standard errors in parentheses.
+* p<.1, ** p<.05, ***p<.01

@@ -1,0 +1,5 @@
+stage,N
+Initial (pooled),343027
+After urban filter,174760
+After tenure filter,149138
+After positive area and weight filters,149138
